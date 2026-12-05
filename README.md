@@ -167,6 +167,10 @@ Screenshots in `docs/` are headless Edge captures of `docs/example-report.html`,
 | ![RBAC](docs/rbac.png) | ![RBAC, dark](docs/rbac-dark.png) |
 | ![Network](docs/network.png) | ![Pods](docs/pods.png) |
 
+## Related projects
+
+- [dockerfile-lint](https://github.com/chasebuilds/dockerfile-lint): offline Dockerfile and .dockerignore security linter
+
 ## License
 
 MIT, see `LICENSE`.
