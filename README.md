@@ -170,6 +170,7 @@ Screenshots in `docs/` are headless Edge captures of `docs/example-report.html`,
 ## Related projects
 
 - [dockerfile-lint](https://github.com/chasebuilds/dockerfile-lint): offline Dockerfile and .dockerignore security linter
+- [tf-plan-lint](https://github.com/chasebuilds/tf-plan-lint): offline Terraform plan JSON security and change-risk auditor
 
 ## License
 
